@@ -1,0 +1,81 @@
+.lista {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.texto {
+  flex: 1;
+  word-break: break-word;
+}
+
+.acoes {
+  display: flex;
+  gap: 8px;
+}
+
+.editar,
+.remover,
+.salvar,
+.cancelar {
+  padding: 6px 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.editar {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+.remover {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.salvar {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.cancelar {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.formEdicao {
+  display: flex;
+  flex: 1;
+  gap: 8px;
+}
+
+.campo {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  outline: none;
+}
+
+.vazio {
+  margin: 0;
+  text-align: center;
+  color: #64748b;
+}
